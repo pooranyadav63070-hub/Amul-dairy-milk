@@ -1,0 +1,294 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+}
+
+header {
+  background: #e0f7f3;
+  color: light green;
+  padding: 25px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+header p {
+  margin: 5px 0 0;
+}
+
+nav {
+  background: #004B2D;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+}
+nav a:hover {
+  background: #00965E;
+}
+
+section {
+  padding: 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.product:hover {
+  transform: scale(1.05);
+}
+.product img {
+  width: 100%;
+  border-radius: 8px;
+  max-height: 150px;
+  object-fit: cover;
+}
+.product h3 {
+  margin: 10px 0 5px;
+}
+
+.about,
+.contact {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  background: #00704A;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+form button:hover {
+  background: #00965E;
+}
+
+footer {
+  background: #004B2D;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+/* Background Section */
+section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  
+  background: url("WhatsApp Image 2025-09-29 at 1.54.38 PM.jpg") no-repeat center center/cover;
+  overflow: hidden;
+}
+
+/* Glass Effect Container */
+.glass-container {
+  width: 320px;
+  padding: 30px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  text-align: center;
+  color: #fff;
+}
+
+/* Heading */
+.glass-container h2 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Inputs */
+.glass-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  color: #333;
+}
+
+/* Button */
+.glass-container button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #a0522d; /* Button color */
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.glass-container button:hover {
+  background: #7b3c1c; /* Hover color */
+}
+
+/* Links */
+.glass-container .links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.glass-container .links a {
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.glass-container .links a:hover {
+  text-decoration: underline;
+}
+/* Splash Screen Styles */
+#splash {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: #ffffff; /* Background color */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  flex-direction: column;
+}
+
+/* Milk package image */
+.package {
+  width: 200px;
+  animation: crack 2s forwards;
+}
+
+/* Milk splash gif */
+.milk {
+  position: absolute;
+  width: 300px;
+  opacity: 0;
+  animation: milkflow 2s 1s forwards;
+}
+
+/* Animations */
+@keyframes crack {
+  0% {transform: scale(1);}
+  100% {transform: scale(0.9) rotate(10deg);}
+}
+@keyframes milkflow {
+  0% {opacity: 0; transform: translateY(-50px);}
+  100% {opacity: 1; transform: translateY(0);}
+}
+
+/* Hide the rest of site initially */
+#main-content {
+  display: none;
+}
+/* ==== Animation Keyframes ==== */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==== Contact Section Animation ==== */
+.contact-info, 
+.contact-form {
+  animation: fadeUp 1s ease forwards;
+  opacity: 0; /* start hidden */
+}
+
+/* Left card थोड़ा पहले आए */
+.contact-info {
+  animation-delay: 0.2s;
+}
+
+/* Right card थोड़ा बाद में आए */
+.contact-form {
+  animation-delay: 0.4s;
+}
+
+/* Button Hover Effect */
+.contact-form button {
+  background: linear-gradient(135deg, #00704A, #00965E);
+  transition: all 0.4s ease;
+}
+.contact-form button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #00965E, #00B978);
+}
+
+/* Input fields hover/focus */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #00704A;
+  box-shadow: 0 0 5px rgba(0,112,74,0.3);
+  outline: none;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* 220px को बढ़ा दिया */
+  gap: 20px;
+}
+
+.product {
+  background:white;
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  padding:15px;
+  text-align:center;
+  transition:transform 0.3s;
+  box-sizing: border-box;    /* ये ज़रूरी है */
+}
+
+.product img {
+  width: 100%;
+  height: 150px;             /* fixed height */
+  object-fit: cover;         /* image stretch नहीं होगी */
+  border-radius:8px;
+  display:block;
+}
